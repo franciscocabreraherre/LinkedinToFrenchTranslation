@@ -2,8 +2,11 @@ import json
 import random
 
 # --- CONFIGURATION & LEXICONS ---
-# I need to expand these in order to make the dataset more complex and noisy, while still maintaining a clear mapping to the clean target.
-# Actually, need to do that with all the componets of the input, not just the jargon. The hooks, the emojis, the hashtags, all of that should be more varied and less predictable...
+## I need to expand these in order to make the dataset more complex and noisy, while still maintaining a clear 
+## mapping to the clean target.
+## Actually, need to do that with all the componets of the input, not just the jargon. The hooks, the emojis, 
+## the hashtags, all of that should be more varied and less predictable...
+
 jargon_data = [
     {"jargon": "disrupter le marché", "normal": "innover sur le marché"},
     {"jargon": "onboarder les talents", "normal": "recruter de nouveaux employés"},
