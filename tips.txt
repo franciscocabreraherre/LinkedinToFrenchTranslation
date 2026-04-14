@@ -1,0 +1,17 @@
+Tips for your Model
+
+    Preprocessing: You might want to normalize the white space (the double newlines) if you want a more "compressed" output, or keep them if you want the model to learn the "LinkedIn spacing" style.
+
+    Evaluation: For style transfer, BLEU score is often insufficient because it penalizes creative rephrasing. I recommend using BERTScore or human evaluation to see if the "Normal French" targets feel natural.
+	
+The 5 Categories
+
+    AI Hype (Synthetic/Generated Style): Heavy on lists, "must-know" alerts, and 🤖/🚀 emojis.
+
+    The Humble-Brag/Success Story: Transformation arcs from "failure" to "growth."
+
+    Corporate Euphemism (Management): Masking reality with "mindset" and "agility."
+
+    The "Thought Leadership" Manifesto: One-sentence-per-line formatting with a call to action.
+
+    Recruitment & "Exciting" News: Over-enthusiastic announcements about new roles or hires.
